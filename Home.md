@@ -1,7 +1,8 @@
 # Welcome to the yonghuatang wiki!
-## Using `Git CMD`  
+## Using `Git CMD`   
 **Commands**  
 `dir` to display a list of files and subdirectories in a directory  
+`git clone <HTTPS>` to clone a online repository  
 `git status` to check status  
 `git pull` to pull from remote (online) repo  
 `git add <filename>` to stage changes of a particular file  
