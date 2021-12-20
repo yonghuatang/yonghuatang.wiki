@@ -11,11 +11,3 @@
 `git commit -m "your message here"` to commit with the message "your message here"  
 `git push` to push to remote (online) repo
 
-## h2  
-**some text here**  
-
-### h3  
-`some text here`  
-```
-show some code
-```
