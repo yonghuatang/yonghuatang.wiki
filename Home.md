@@ -1,5 +1,5 @@
 # Welcome to the yonghuatang wiki!
-## Using `Git CMD` (Windows) &ensp; <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" width="30" height="30">  
+## Using `Git CMD` (Windows) &ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Git-logo.svg" width="72" height="30"> &nbsp; <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" width="30" height="30">  
 ### ⚙ **Commands**  
 \>**`dir`** to display a list of files and subdirectories in a directory (for Windows, not related to `git`)  
 \>**`git clone <HTTPS>`** to clone a online repository  
