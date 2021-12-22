@@ -9,9 +9,11 @@
 \>**`git add -A`** to stage all changes  
 \>**`git restore --staged <filename>`** to unstage a particular file  
 \>**`git commit -m "your message here"`** to commit with the message "your message here"  
-\>**`git push <remote-name> <branch-name>`** to push to remote (online) repo. Usually `<remote-name>` is `origin`, and `<branch-name>` is `main`/`master`.  
+\>**`git push <remote-name> <branch-name>`** to push to remote (online) repo. Usually `<remote-name>` is `origin`, and `<branch-name>` is `main`/`master`  
+\>**`git branch`** to show existing local branches  
+\>**`git branch -b <branch-name>`** to create new local branch called `<branch-name>` ??  
 \>**`git checkout`**
 ### ⚠ Danger zone
-\>**`git `**  
-\>**`git remote prune <remote-name>`** prunes all local unreachable remote branch refs
+\>**`git branch -d <branch-name>`** ??  
+\>**`git remote prune <remote-name>`** to prune all local unreachable remote branch refs
 
