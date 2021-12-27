@@ -4,7 +4,8 @@
 \>**`dir`** to display a list of files and subdirectories in a directory (for Windows, not related to `git`)  
 \>**`git clone <HTTPS>`** to clone a online repository  
 \>**`git status`** to check status  
-\>**`git pull`** to pull from remote (online) repo  
+\>**`git fetch`** to fetch from remote (online) repo 
+\>**`git pull`** to pull from remote repo  
 \>**`git add <filename>`** to stage changes of a particular file  
 \>**`git add -A`** to stage all changes  
 \>**`git restore --staged <filename>`** to unstage a particular file  
