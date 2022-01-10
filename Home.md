@@ -14,7 +14,7 @@
 \>**`git push <remote-name> <branch-name>`** to push to remote (online) repo. Usually `<remote-name>` is `origin`, and `<branch-name>` is `main`/`master`  
 \>**`git branch`** to show existing local branches  
 \>**`git branch -b <branch-name>`** to create new local branch called `<branch-name>` ??  
-\>**`git checkout`**
+\>**`git checkout <branch-name>`** switch to branch `<branch-name>`  
 ### ⚠ Danger zone
 \>**`git branch -d <branch-name>`** ??  
 \>**`git remote prune <remote-name>`** to prune all local unreachable remote branch refs
