@@ -3,7 +3,7 @@
 ### ⚙ **Commands**  
 \>**`dir`** to display a list of files and subdirectories in a directory (for Windows, not related to `git`)  
 \>**`git clone <HTTPS>`** to clone a online repository  
-\>**`git remote`** to check remote repo url  
+\>**`git remote -v`** to check remote repo URL  
 \>**`git status`** to check status  
 \>**`git fetch`** to fetch from remote (online) repo  
 \>**`git pull`** to pull from remote repo  
