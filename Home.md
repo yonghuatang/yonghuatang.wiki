@@ -5,7 +5,7 @@
 \>**`git clone <HTTPS>`** to clone a online repository  
 \>**`git remote`** to check remote repo url  
 \>**`git status`** to check status  
-\>**`git fetch`** to fetch from remote (online) repo 
+\>**`git fetch`** to fetch from remote (online) repo  
 \>**`git pull`** to pull from remote repo  
 \>**`git add <filename>`** to stage changes of a particular file  
 \>**`git add -A`** to stage all changes  
